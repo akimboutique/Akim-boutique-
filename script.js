@@ -12,6 +12,82 @@ document.querySelectorAll('.nav-link').forEach(link => {
   });
 });
 document.getElementById('year').textContent = new Date().getFullYear();
+
+async function loadProducts() {
+  const grid = document.getElementById('product-grid');
+  if (!grid) return;
+  try {
+    const response = await fetch('./products.json', { cache: 'no-store' });
+    if (!response.ok) throw new Error('Impossible de charger les produits');
+    const products = await response.json();
+    const activeProducts = products.filter(product => product.active);
+    grid.replaceChildren();
+
+    if (activeProducts.length === 0) {
+      grid.textContent = 'Aucun produit n’est disponible pour le moment. Revenez bientôt.';
+      return;
+    }
+
+    activeProducts.forEach(product => {
+      const card = document.createElement('article');
+      card.className = 'offer-card product-card' + (product.featured ? ' featured' : '');
+
+      const visual = document.createElement('div');
+      visual.className = 'product-visual product-visual-' + product.visual;
+      const visualTitle = document.createElement('span');
+      visualTitle.textContent = product.visual === 'video' ? 'IA' : product.visual === 'web' ? 'WEB' : 'DIGITAL';
+      const visualLabel = document.createElement('small');
+      visualLabel.textContent = product.visualLabel || 'PRODUIT DIGITAL';
+      visual.append(visualTitle, visualLabel);
+
+      const category = document.createElement('div');
+      category.className = 'card-index';
+      category.textContent = product.category;
+
+      const title = document.createElement('h3');
+      title.textContent = product.title;
+
+      const description = document.createElement('p');
+      description.textContent = product.description;
+
+      const meta = document.createElement('div');
+      meta.className = 'product-meta';
+      const price = document.createElement('strong');
+      price.textContent = product.price;
+      const commission = document.createElement('span');
+      commission.textContent = 'Commission annoncée : ' + product.commission;
+      meta.append(price, commission);
+
+      const actions = document.createElement('div');
+      actions.className = 'product-actions';
+      const discover = document.createElement('a');
+      discover.className = 'button button-quiet';
+      discover.href = product.discoveryUrl;
+      discover.target = '_blank';
+      discover.rel = 'noopener noreferrer';
+      discover.textContent = 'Découvrir le produit ↗';
+      const buy = document.createElement('a');
+      buy.className = 'button button-primary';
+      buy.href = product.checkoutUrl;
+      buy.target = '_blank';
+      buy.rel = 'noopener noreferrer';
+      buy.textContent = 'Acheter maintenant ↗';
+      actions.append(discover, buy);
+
+      const status = document.createElement('span');
+      status.className = 'status';
+      status.textContent = product.type === 'own' ? 'Produit AKIM BOUTIQUE' : 'Lien affilié Chariow';
+
+      card.append(visual, category, title, description, meta, actions, status);
+      grid.append(card);
+    });
+  } catch (error) {
+    grid.textContent = 'Nos produits ne peuvent pas être affichés pour le moment. Merci de réessayer plus tard.';
+    console.error(error);
+  }
+}
+loadProducts();
+
 const sections = [...document.querySelectorAll('main section[id]')];
 const links = [...document.querySelectorAll('.nav-link')];
 if ('IntersectionObserver' in window) {
