@@ -35,7 +35,7 @@ async function loadProducts() {
       const visual = document.createElement('div');
       visual.className = 'product-visual product-visual-' + product.visual;
       const cover = document.createElement('img');
-      const coverFiles = { video: 'assets/cover-video-ia.svg', web: 'assets/cover-site-ia.svg' };
+      const coverFiles = { video: 'assets/product-video-promo.svg', web: 'assets/product-web-promo.svg' };
       cover.src = coverFiles[product.visual] || 'assets/cover-video-ia.svg';
       cover.alt = 'Visuel de présentation : ' + product.title;
       cover.loading = 'lazy';
