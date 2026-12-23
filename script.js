@@ -34,11 +34,13 @@ async function loadProducts() {
 
       const visual = document.createElement('div');
       visual.className = 'product-visual product-visual-' + product.visual;
-      const visualTitle = document.createElement('span');
-      visualTitle.textContent = product.visual === 'video' ? 'IA' : product.visual === 'web' ? 'WEB' : 'DIGITAL';
-      const visualLabel = document.createElement('small');
-      visualLabel.textContent = product.visualLabel || 'PRODUIT DIGITAL';
-      visual.append(visualTitle, visualLabel);
+      const cover = document.createElement('img');
+      const coverFiles = { video: 'assets/cover-video-ia.svg', web: 'assets/cover-site-ia.svg' };
+      cover.src = coverFiles[product.visual] || 'assets/cover-video-ia.svg';
+      cover.alt = 'Visuel de présentation : ' + product.title;
+      cover.loading = 'lazy';
+      cover.decoding = 'async';
+      visual.append(cover);
 
       const category = document.createElement('div');
       category.className = 'card-index';
