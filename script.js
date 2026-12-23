@@ -54,9 +54,9 @@ async function loadProducts() {
       meta.className = 'product-meta';
       const price = document.createElement('strong');
       price.textContent = product.price;
-      const commission = document.createElement('span');
-      commission.textContent = 'Commission annoncée : ' + product.commission;
-      meta.append(price, commission);
+      const seller = document.createElement('span');
+      seller.textContent = product.seller ? 'Proposé par ' + product.seller : 'Ressource numérique';
+      meta.append(price, seller);
 
       const actions = document.createElement('div');
       actions.className = 'product-actions';
