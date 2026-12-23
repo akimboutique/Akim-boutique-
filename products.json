@@ -3,15 +3,16 @@
     "id": "videos-ia",
     "active": true,
     "category": "INTELLIGENCE ARTIFICIELLE",
-    "title": "Créez des vidéos IA virales gratuitement",
-    "description": "Découvrez une ressource consacrée à la création de vidéos avec des outils d’intelligence artificielle.",
+    "title": "Créez des vidéos avec l’intelligence artificielle",
+    "description": "Découvrez une formation pratique consacrée à la création de vidéos avec des outils d’intelligence artificielle.",
     "price": "12 100 CDF",
     "commission": "30 %",
     "discoveryUrl": "https://chariow.ly/AUSFQ3XPLP",
     "checkoutUrl": "https://chariow.ly/AUSFQ3XPLP/checkout",
     "visual": "video",
     "visualLabel": "CRÉATION VIDÉO",
-    "featured": true
+    "featured": true,
+    "seller": "IA SORAYI"
   },
   {
     "id": "site-web-ia",
@@ -25,6 +26,7 @@
     "checkoutUrl": "https://chariow.ly/Y0MK3GBU53/checkout",
     "visual": "web",
     "visualLabel": "CRÉATION DE SITE",
-    "featured": false
+    "featured": false,
+    "seller": "Jonathan Jesther"
   }
 ]
