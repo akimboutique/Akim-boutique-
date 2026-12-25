@@ -1,32 +1,32 @@
 [
   {
+    "id": "site-web-ia",
+    "active": true,
+    "category": "ENTREPRENEURIAT & E-COMMERCE",
+    "title": "Crée ta boutique en ligne en 5 jours",
+    "description": "Une formation pour apprendre à créer une boutique de vente en ligne, même en débutant, avec des outils accessibles depuis un smartphone.",
+    "price": "22 806,46 CDF",
+    "commission": "25 %",
+    "discoveryUrl": "https://chariow.ly/Y0MK3GBU53",
+    "checkoutUrl": "https://chariow.ly/Y0MK3GBU53/checkout",
+    "visual": "web",
+    "visualLabel": "BOUTIQUE EN LIGNE",
+    "featured": true,
+    "seller": "Jonathan Jesther"
+  },
+  {
     "id": "videos-ia",
     "active": true,
     "category": "INTELLIGENCE ARTIFICIELLE",
-    "title": "Créez des vidéos avec l’intelligence artificielle",
-    "description": "Découvrez une formation pratique consacrée à la création de vidéos avec des outils d’intelligence artificielle.",
+    "title": "Créez des vidéos IA, même en partant de zéro",
+    "description": "Une formation rapide pour découvrir comment créer des vidéos avec l’intelligence artificielle, sans abonnement annoncé sur l’affiche.",
     "price": "12 100 CDF",
     "commission": "30 %",
     "discoveryUrl": "https://chariow.ly/AUSFQ3XPLP",
     "checkoutUrl": "https://chariow.ly/AUSFQ3XPLP/checkout",
     "visual": "video",
-    "visualLabel": "CRÉATION VIDÉO",
-    "featured": true,
-    "seller": "IA SORAYI"
-  },
-  {
-    "id": "site-web-ia",
-    "active": true,
-    "category": "TECHNOLOGIE & IA",
-    "title": "Créer un site web avec l’IA, sans coder",
-    "description": "Une ressource pour découvrir comment créer un site web avec l’intelligence artificielle, sans développeur.",
-    "price": "26 177,85 CDF",
-    "commission": "20 %",
-    "discoveryUrl": "https://chariow.ly/Y0MK3GBU53",
-    "checkoutUrl": "https://chariow.ly/Y0MK3GBU53/checkout",
-    "visual": "web",
-    "visualLabel": "CRÉATION DE SITE",
+    "visualLabel": "CRÉATION VIDÉO IA",
     "featured": false,
-    "seller": "Jonathan Jesther"
+    "seller": "IA SORAYI"
   }
 ]
